@@ -1,0 +1,24 @@
+Creating a Blog Post
+
+Current project is using useState() hook
+--- upgrade the approach to useReducer() hook (write all the relevant configurations accordingly like types,actions,reducers,initial state etc)
+
+current project is using a useEffect() with fetch approach to fetch data
+--- upgrade the approach to use React Router's loader prop to fetch all data and then only render components.
+
+current project is using prop-drilling to for communications with two child components:
+
+        --- Use RHF (React Hook Forms to gather data from form,apply validation for both fields with 'required'
+            validation state,apply custom error notifications)
+
+         --- replace this approach to use the Context API (write all relevant code for creating Context,define Providers,
+             ,let the context consumers use the right hooks to obtain data form context api)
+         --- Once your project has fully upgraded to context api , save the project with name 'fromPropToContext.zip'
+
+Make a copy of this zip file and rename it to 'fromContextToRedux.zip'
+
+         --- Install the RTK (Redux Tool Kit) library .
+
+         --- Move the project from using context api to use Redux (create redux store,configure,write actions,reducers,types etc)
+
+    -- remove node_modues and upload ward both the zip files (fromPropToContext.zip and fromContextToRedux.zip)
